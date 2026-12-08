@@ -1,6 +1,6 @@
 🧩 BFS Maze Solver
 
-An interactive maze-solving application built with Python using the Breadth-First Search (BFS) algorithm to find the shortest path between a starting point and a goal.
+An interactive maze-solving game built with Python using the Breadth-First Search (BFS) algorithm to find the shortest path between a starting point and a goal.
 
 🚀 Live Demo
 
