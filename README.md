@@ -4,7 +4,7 @@ An interactive maze-solving application built with Python using the Breadth-Firs
 
 🚀 Live Demo
 
-[Click Here to Try the App
+[Click Here to Try the Game
 ](https://ftqhrtymqqsqvm27wnmmaj.streamlit.app/)
 
 ✨ Features
